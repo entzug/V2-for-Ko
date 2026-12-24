@@ -4,7 +4,7 @@ WORKDIR /app
 USER root
 
 # 固定 Xray 版本,避免 latest 变化导致构建结果不可控(升级时改这里)
-ARG XRAY_VERSION=v26.11.9
+ARG XRAY_VERSION=v26.12.22
 
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY entrypoint.sh ./
